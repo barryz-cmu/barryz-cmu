@@ -5,10 +5,10 @@ CS @ Carnegie Mellon '28 · SWE moving into ML · looking for SWE / ML internshi
 ### Projects
 
 - **[ParticiPig](https://github.com/barryz-cmu/ParticiPig)**: pet game that rewards going to class
-- **[Songify](https://github.com/barryz-cmu/TartanHacksSongify)**: turns your screen into a song with LLMs ([notebook](https://github.com/barryz-cmu/TartanHacksSongify/blob/main/notebooks/pipeline_walkthrough.ipynb))
 - **[Polywatch](https://github.com/barryz-cmu/NexHacksPolywatch)**: ML anomaly detection for prediction markets
-- **[cserpent](https://github.com/rbdannenberg/cserpent)**: Serpent-to-C++ compiler (contributor)
+- **[Songify](https://github.com/barryz-cmu/TartanHacksSongify)**: turns your screen into a song with LLMs ([notebook](https://github.com/barryz-cmu/TartanHacksSongify/blob/main/notebooks/pipeline_walkthrough.ipynb))
 - **[Restaurant ordering](https://github.com/barryz-cmu/restaurant)**: online ordering for a local restaurant
+- **[cserpent](https://github.com/rbdannenberg/cserpent)**: Serpent-to-C++ compiler (contributor)
 - **[LockedInterview](https://github.com/barryz-cmu/LockedInterview)**: AI mock-interview coach
 
 ### Tech
