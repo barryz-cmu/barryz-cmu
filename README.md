@@ -13,12 +13,12 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**ParticiPig**](https://github.com/barryz-cmu/ParticiPig) | Pet game that rewards going to class: geolocation-verified check-ins, a shop and pig battles. | React, Express, PostgreSQL, JWT |
 | [**Songify**](https://github.com/barryz-cmu/TartanHacksSongify) · TartanHacks '26 | Watches your screen and writes and performs a song about it; built for memorizing study material. Agentic pipeline with LLM-as-judge self-critique. [Walkthrough notebook →](https://github.com/barryz-cmu/TartanHacksSongify/blob/main/notebooks/pipeline_walkthrough.ipynb) | Claude / GPT-4o vision, FastAPI, librosa, Next.js |
 | [**Polywatch**](https://github.com/barryz-cmu/NexHacksPolywatch) · NexHacks '26 | Flags anomalies in Polymarket prediction markets with a 4-layer ensemble (robust stats, Isolation Forest / LOF / One-Class SVM, autoencoder, GRU / Transformer forecasters) and maps exposure across related markets. | PyTorch, scikit-learn, pandas, Next.js |
-| [**LockedInterview**](https://github.com/barryz-cmu/LockedInterview) · NovaHacks '25 | Voice-based mock interviews: Whisper transcription and streamed STAR-method scoring from an LLM coach. | FastAPI, OpenRouter, Modal, Express |
-| [**ParticiPig**](https://github.com/barryz-cmu/ParticiPig) | Pet game that rewards going to class: geolocation-verified check-ins, a shop and pig battles. | React, Express, PostgreSQL, JWT |
 | [**Restaurant ordering system**](https://github.com/barryz-cmu/restaurant) | Online ordering for a local restaurant, to cut its reliance on commission-based delivery apps. | Node.js, Express, PostgreSQL |
 | [**cserpent**](https://github.com/rbdannenberg/cserpent) (contributor) | Serpent-to-C++ compiler: string operations, array allocation, operator overloading for arrays. | C++ |
+| [**LockedInterview**](https://github.com/barryz-cmu/LockedInterview) · NovaHacks '25 | Voice-based mock interviews: Whisper transcription and streamed STAR-method scoring from an LLM coach. | FastAPI, OpenRouter, Modal, Express |
 
 ### Tech
 
